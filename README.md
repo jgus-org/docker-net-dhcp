@@ -32,8 +32,8 @@ Note: If you get an error like `invalid rootfs in image configuration`, try upgr
 
 ## Other tags
 
-There are a number of supported tags for different architectures and versions, the format is
-`<version>-<os>-<architecture>`. For example, `latest-linux-arm-v7` would install the newest build for ARMv7 (e.g. for
+There are a number of supported tags for different architectures and versions. The format is
+`<version>-<os>-<architecture>[-<variant>]`. For example, `latest-linux-arm-v7` would install the newest build for ARMv7 (e.g. for
 Raspberry Pi).
 
 ### Version
@@ -50,8 +50,8 @@ Currently only `linux` is supported.
 
 - `amd64`: Intel / AMD 64-bit
 - `386`: Intel / AMD legacy 32-bit
-- `arm64-v8`: ARMv8 64-bit
-- `arm-v7`: ARMv7 (e.g. Raspberry Pi)
+- `arm64` (variant `v8`): ARMv8 64-bit — tag suffix is `arm64-v8`
+- `arm` (variant `v7`): ARMv7 (e.g. Raspberry Pi) — tag suffix is `arm-v7`
 
 Unfortunately Docker plugin images don't support multiple architectures per tag.
 
